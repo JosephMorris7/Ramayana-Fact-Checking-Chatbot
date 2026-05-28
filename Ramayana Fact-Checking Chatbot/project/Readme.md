@@ -253,6 +253,6 @@ In `factchecker-pipeline.py`, comment out the lines in 474 to 496 in append meth
 
 # 📧 Contact
 
-For bug or error reports and feature requests related to FactChecker, please write an email to pradyuman.thakur@gmail.com
+For bug or error reports and feature requests related to FactChecker, please write an email to joseph931508@gmail.com
 
 ---
